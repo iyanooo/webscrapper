@@ -1,0 +1,18 @@
+# Configuration template for UPS + FedEx Website Finder
+# Copy this file to config.yaml and add your actual API keys
+
+google:
+  api_key: "YOUR_GOOGLE_API_KEY_HERE"
+  # Get your Search Engine ID from: https://cse.google.com/cse/
+  search_engine_id: "YOUR_SEARCH_ENGINE_ID_HERE"
+
+# DuckDuckGo doesn't require API keys
+duckduckgo:
+  enabled: true
+  max_results_per_query: 10
+
+# Search settings
+search:
+  max_results: 50
+  delay_between_requests: 1
+  timeout: 10
